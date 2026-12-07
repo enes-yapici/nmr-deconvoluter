@@ -22,7 +22,7 @@ in a single run.
 ## Installation
 
 ```bash
-git clone https://github.com/<your-username>/nmr-deconvoluter.git
+git clone https://github.com/enes-yapici/nmr-deconvoluter.git
 cd nmr-deconvoluter
 python -m venv .venv && source .venv/bin/activate
 pip install .
